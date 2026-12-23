@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+tidepool_settings.json
+
+# Early loose exports, before the full provenance header
+/tidepool_*.csv
